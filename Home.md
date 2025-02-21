@@ -7,7 +7,6 @@ https://cfdi33.ntlink.com.mx/Facturacion40/
 
 ## Inicio de Sesión 
 
-
-
+## Conoce el portal NTLink
 
 Al ingresar, el usuario se encuentra con una pantalla de bienvenida que muestra la imagen de portada del portal y, a la izquierda, un menú principal. Este menú facilita la navegación a las diferentes áreas funcionales del sistema, tales como Empresas, Facturación, Clientes, Reporte CFDI, Usuarios, Compra de Folios, Quejas y Soporte, entre otros. La interfaz está diseñada para ser intuitiva y accesible, permitiendo realizar las operaciones de facturación de manera ágil y segura.
