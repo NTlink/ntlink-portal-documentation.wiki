@@ -4,10 +4,10 @@ La sección de CFDI es el corazón del portal, donde se crean y gestionan los CF
 
 
 
-## 3.1 CFDI 4.0 General
+## CFDI 4.0 General
 
 
-### 3.1.1 Datos Generales
+### Datos Generales
 
 En este apartado se introducen los datos primordiales del comprobante:
 
@@ -16,21 +16,21 @@ En este apartado se introducen los datos primordiales del comprobante:
     Datos adicionales como forma de pago, método de pago, número de certificado y sello digital.
     Para ciertos clientes (como “Público en general”) se incluye además la “Información global” que agrupa datos de periodicidad, mes(es) y año.
 
-### 3.1.2 Relacionados
+### Relacionados
 
 Esta subsección permite vincular facturas previas o complementarias:
 
     Se introduce el folio fiscal (UUID) de la factura relacionada.
     Se selecciona el tipo de relación que describe cómo se vinculan los documentos (por ejemplo, sustitución o devolución).
 
-### 3.1.3 Conceptos
+### Conceptos
 
 Aquí se registran los conceptos o partidas que componen la factura:
 
     Cada concepto incluye campos obligatorios como clave del producto o servicio, descripción, cantidad, unidad, valor unitario e importe.
     Se ofrece la opción de reusar conceptos previamente guardados a través del botón “Histórico” o buscarlos mediante el “ProdServ”.
 
-### 3.1.4 Impuestos
+### Impuestos
 
 En este apartado se detallan los impuestos aplicables a la factura:
 
@@ -41,4 +41,8 @@ En este apartado se detallan los impuestos aplicables a la factura:
 
 
 ## XML y PDF
+
+
+
+# Complementos Disponibles 
 
