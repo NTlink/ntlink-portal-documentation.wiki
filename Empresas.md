@@ -1,13 +1,13 @@
 
-## **Empresas**
+## 🏛️ **Empresas**
 
 La sección de **Empresas** se encarga de administrar la información relativa a las compañías o personas físicas que utilizan el portal para emitir facturas.
 
-### **Agregar Empresa**
+### 🏗️ **Agregar Empresa**
 
 El portal permite registrar una nueva empresa en el sistema. El proceso incluye:
 
-#### **Sección Datos**
+#### ℹ️ **Sección Datos**
 - Ingresar los datos generales de la empresa:
   - Nombre.
   - RFC.
@@ -15,7 +15,7 @@ El portal permite registrar una nueva empresa en el sistema. El proceso incluye:
 - Completar los **campos obligatorios**, identificados con un asterisco.
 - Confirmar el registro mediante la acción **“Agregar”**.
 
-#### **Carga de Logotipo**
+#### 🦅 **Carga de Logotipo**
 
 El portal ofrece la opción de subir el logotipo corporativo de la empresa.
 
@@ -24,13 +24,13 @@ El portal ofrece la opción de subir el logotipo corporativo de la empresa.
 
 ---
 
-### **Sección Dirección**
+### 🗺️ **Sección Dirección**
 
 Se debe agregar la información del **domicilio fiscal** de la empresa, incluyendo la dirección completa.
 
 ---
 
-### **Carga de Certificado de Sello Digital (CSD)**
+### 🈂️ **Carga de Certificado de Sello Digital (CSD)**
 
 Aquí se carga el **certificado digital** necesario para firmar electrónicamente los CFDI.
 
@@ -39,7 +39,7 @@ Aquí se carga el **certificado digital** necesario para firmar electrónicament
 
 ---
 
-### **Lugar de Expedición/Sucursales**
+### 🔍 **Lugar de Expedición/Sucursales**
 
 Para emitir facturas, es necesario configurar el **Lugar de expedición**:
 
@@ -48,6 +48,6 @@ Para emitir facturas, es necesario configurar el **Lugar de expedición**:
 
 ---
 
-### **Guarda tus Conceptos**
+### ℹ️  **Guarda tus Conceptos**
 
 ---
