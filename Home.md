@@ -17,7 +17,7 @@ Ingrese a la página de registro: [Factura Gratuito 4.0](https://cfdi33.ntlink.c
 
 Complete el formulario con sus datos fiscales.
 
-Adjunte los archivos requeridos (FIEL y CSD).
+Firme la solicitud con su FIEL.
 
 Enviar la solicitud y esperar la confirmación.
 
