@@ -1,16 +1,30 @@
-La sección de Clientes está dedicada a la gestión de la información de los receptores de los CFDI.
+## **Clientes**
 
+La sección de **Clientes** está destinada a gestionar la información de los receptores de los CFDI.
 
-## Agregar Cliente
+### 🧑‍🤝‍🧑 **Agregar Cliente**
 
-Para registrar un nuevo cliente se deben capturar los siguientes datos:
+Para registrar un nuevo cliente, se deben capturar los siguientes datos:
 
-### Datos
+#### ℹ️  **Datos**
 
-    Datos obligatorios: RFC, razón social (nombre o denominación), régimen fiscal, dirección (al menos el código postal) y dirección de correo electrónico.
-    El proceso permite posteriormente editar o eliminar clientes según se requiera, facilitando la administración de la cartera de clientes.
+- **Datos obligatorios**:
+  - RFC.
+  - Razón social (nombre o denominación).
+  - Régimen fiscal.
+  - Dirección (al menos el código postal).
+  - Dirección de correo electrónico.
+  
+El proceso permite **editar o eliminar clientes** según sea necesario, facilitando la administración de la cartera de clientes.
 
-### Dirección
+### 🗺️ **Dirección**
 
-## Edicion de datos de clientes 
+Se debe ingresar la dirección completa del cliente, incluida la **calle, número exterior, número interior**, y los campos relevantes como **colonia, municipio, estado y código postal**.
 
+---
+
+## ℹ️ **Edición de Datos de Clientes**
+
+La plataforma permite la **edición** de los datos de los clientes en cualquier momento, asegurando que la información esté siempre actualizada y correcta.
+
+---
