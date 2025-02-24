@@ -31,11 +31,11 @@ Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus prueb
 
 + Adjunte los siguientes documentos:
 
- > Formatos completos y firmados.
+ * Formatos completos y firmados.
 
- > Comprobante de pago.
+ * Comprobante de pago.
 
- > Constancia de situación fiscal actualizada.
+ * Constancia de situación fiscal actualizada.
 
 + Envíe toda la documentación al equipo de soporte de NTLink.
 
