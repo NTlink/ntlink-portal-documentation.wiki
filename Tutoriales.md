@@ -2,10 +2,14 @@
 
 Aquí tienes una lista de videos de nuestro canal, selecciona el que se adapte a tu necesidad de soporte:
 
+<a href="https://www.youtube.com/@ntlinkcomunicaciones2617" target="_blank" style="padding:20px">
     <img src="https://raw.githubusercontent.com/NTlink/ntlink-ws-cfdi-documentation/refs/heads/master/home/youtube.png" 
-         alt="Logo Youtube NTLink" width="20">
+         alt="Logo Youtube NTLink" width="50">
+</a>
 
-[Portal Nómina NTLink - ¿Cómo utilizar la función "Plantilla"?](https://www.youtube.com/watch?v=r7_LG4ry8yA)
+<a href="https://www.youtube.com/watch?v=r7_LG4ry8yA" target="_blank" style="padding:20px">
+    <img src="https://raw.githubusercontent.com/NTlink/ntlink-ws-cfdi-documentation/refs/heads/master/home/youtube.png" alt="Logo Youtube NTLink" width="50">
+</a> [Portal Nómina NTLink - ¿Cómo utilizar la función "Plantilla"?](https://www.youtube.com/watch?v=r7_LG4ry8yA)
 
 [¿Cómo funciona la sección IMPUESTOS - Portal CFDI NTLink ? #sat #facturas #cfdi](https://www.youtube.com/watch?v=Y_QdqOfWWL0)
 
