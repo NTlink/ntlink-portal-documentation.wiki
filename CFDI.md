@@ -1,7 +1,3 @@
-Aquí tienes la información sobre CFDI 4.0 en un formato más claro y estilizado en Markdown:
-
----
-
 ## 📝 CFDI 4.0 - General
 
 ### ℹ️ **Datos Generales**
