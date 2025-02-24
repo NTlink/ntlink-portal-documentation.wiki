@@ -1,12 +1,13 @@
-Aquí se gestiona la comunicación entre el usuario y el equipo de soporte técnico de NT Link.
 
-    Los usuarios pueden enviar solicitudes o reportar problemas a través de un formulario.
-    Se genera un “ticket” de soporte que permite dar seguimiento a la incidencia.
-    Además, se ofrecen recursos adicionales como tutoriales y videos para solucionar problemas comunes.
+☎️ Aquí se gestiona la comunicación entre el usuario y el equipo de soporte técnico de NT Link.
+
+ + 📝 Los usuarios pueden enviar solicitudes o reportar problemas a través de un formulario.
+ + 🎫 Se genera un “ticket” de soporte que permite dar seguimiento a la incidencia.
+ + 🎥 Además, se ofrecen recursos adicionales como tutoriales y videos para solucionar problemas comunes.
 
 Soporte y Contacto
 
-En NTLink, estamos comprometidos con brindar asistencia y resolver cualquier duda que puedas tener sobre la integración de nuestro servicio de timbrado CFDI. Si necesitas ayuda, puedes ponerte en contacto con nuestro equipo de soporte a través de los siguientes canales:
+📞 En NTLink, estamos comprometidos con brindar asistencia y resolver cualquier duda que puedas tener sobre la integración de nuestro servicio de timbrado CFDI. Si necesitas ayuda, puedes ponerte en contacto con nuestro equipo de soporte a través de los siguientes canales:
 
 # 🛠️ Canales de Soporte
 
