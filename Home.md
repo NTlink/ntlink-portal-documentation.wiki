@@ -3,9 +3,62 @@ El portal de facturación 4.0 es la plataforma web a través de la cual los usua
 https://cfdi33.ntlink.com.mx/Facturacion40/
 
 ## 1️⃣ Registro
+Para completar el registro en el portal de NTLink, es necesario contar con:
+
+Firma Electrónica (FIEL) vigente ante el SAT.
+
+Certificado de Sello Digital (CSD) activo.
+
+Pasos para realizar el registro:
+
+📌 Opción 1: Registro desde el portal gratuito
+
+Ingrese a la página de registro: [Factura Gratuito 4.0](https://cfdi33.ntlink.com.mx/FacturaGratuito40).
+
+Complete el formulario con sus datos fiscales.
+
+Adjunte los archivos requeridos (FIEL y CSD).
+
+Enviar la solicitud y esperar la confirmación.
+
+Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus pruebas.
+
+📌 Opción 2: Registro por correo electrónico
+
+Descargue y complete los formatos adjuntos en el correo de registro.
+
+Asegúrese de que la carta de autorización esté firmada.
+
+Adjunte los siguientes documentos:
+
+Formatos completos y firmados.
+
+Comprobante de pago.
+
+Constancia de situación fiscal actualizada.
+
+Envíe toda la documentación al equipo de soporte de NTLink.
+
+Espere la validación y activación de su cuenta.
+
+💡 Nota: Todos los paquetes de timbrado incluyen IVA y cuentan con actualizaciones del SAT, además de asistencia técnica durante el tiempo de uso.
 
 
 ## 2️⃣ Inicio de Sesión 
+
+Para acceder al portal de facturación y comenzar a generar sus CFDI:
+
+Ingrese a [Factura Gratuito 4.0](https://cfdi33.ntlink.com.mx/FacturaGratuito40).
+
+Haga clic en "Iniciar Sesión".
+
+Introduzca sus credenciales de acceso (usuario y contraseña).
+
+Presione el botón "Acceder".
+
+Una vez dentro, podrá gestionar sus facturas y realizar el timbrado de CFDI.
+
+💡 Si olvidó su contraseña, utilice la opción "Recuperar Contraseña" en la página de inicio.
 
 ## 3️⃣ Conoce el portal NTLink
 
