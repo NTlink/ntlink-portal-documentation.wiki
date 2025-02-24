@@ -2,9 +2,9 @@ Aquí tienes la información sobre CFDI 4.0 en un formato más claro y estilizad
 
 ---
 
-## CFDI 4.0 - General
+## 📝 CFDI 4.0 - General
 
-### **Datos Generales**
+### ℹ️ **Datos Generales**
 
 En esta sección se introducen los datos principales del comprobante fiscal:
 
@@ -16,14 +16,14 @@ En esta sección se introducen los datos principales del comprobante fiscal:
   - Número de certificado y sello digital.
 - Para ciertos clientes, como “Público en general”, se agrega la **Información global**, que incluye datos sobre periodicidad, mes(es) y año.
 
-### **Relacionados**
+### 🔢 **Relacionados**
 
 Permite vincular facturas previas o complementarias:
 
 - **Folio fiscal (UUID)**: Introduce el UUID de la factura relacionada.
 - **Tipo de relación**: Define cómo se vinculan los documentos (por ejemplo, sustitución o devolución).
 
-### **Conceptos**
+### 🔢  **Conceptos**
 
 Aquí se registran los conceptos o partidas que componen la factura:
 
@@ -36,7 +36,7 @@ Aquí se registran los conceptos o partidas que componen la factura:
   - Importe.
 - Se puede **reutilizar conceptos** previamente guardados mediante el botón **“Histórico”** o buscarlos a través de **“ProdServ”**.
 
-### **Impuestos**
+### 🏚️ **Impuestos**
 
 En este apartado se detallan los impuestos aplicables a la factura:
 
@@ -50,8 +50,8 @@ En este apartado se detallan los impuestos aplicables a la factura:
 
 ---
 
-## **XML y PDF**
+## 📝 **XML y PDF**
 
-### **Complementos Disponibles**
+### 🔢 **Complementos Disponibles**
 
 ---
