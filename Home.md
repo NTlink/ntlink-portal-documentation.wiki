@@ -5,60 +5,60 @@ https://cfdi33.ntlink.com.mx/Facturacion40/
 ## 1️⃣ Registro
 Para completar el registro en el portal de NTLink, es necesario contar con:
 
-Firma Electrónica (FIEL) vigente ante el SAT.
++ Firma Electrónica (FIEL) vigente ante el SAT.
 
-Certificado de Sello Digital (CSD) activo.
++ Certificado de Sello Digital (CSD) activo.
 
 Pasos para realizar el registro:
 
-📌 Opción 1: Registro desde el portal gratuito
+📌 Opción 1: Registro desde el portal gratuito ®️ 
 
-Ingrese a la página de registro: [Factura Gratuito 4.0](https://cfdi33.ntlink.com.mx/FacturaGratuito40).
++ Ingrese a la página de registro: [Factura Gratuito 4.0](https://cfdi33.ntlink.com.mx/FacturaGratuito40).
 
-Complete el formulario con sus datos fiscales.
++ Complete el formulario con sus datos fiscales.
 
-Firme la solicitud con su FIEL.
++ Firme la solicitud con su FIEL.
 
-Enviar la solicitud y esperar la confirmación.
++ Enviar la solicitud y esperar la confirmación.
 
 Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus pruebas.
 
-📌 Opción 2: Registro por correo electrónico
+📌 Opción 2: Registro por correo electrónico ®️ 
 
-Descargue y complete los formatos adjuntos en el correo de registro.
++ Descargue y complete los formatos adjuntos en el correo de registro.
 
-Asegúrese de que la carta de autorización esté firmada.
++ Asegúrese de que la carta de autorización esté firmada.
 
-Adjunte los siguientes documentos:
++ Adjunte los siguientes documentos:
 
-Formatos completos y firmados.
+ - Formatos completos y firmados.
 
-Comprobante de pago.
+ - Comprobante de pago.
 
-Constancia de situación fiscal actualizada.
+ - Constancia de situación fiscal actualizada.
 
-Envíe toda la documentación al equipo de soporte de NTLink.
++ Envíe toda la documentación al equipo de soporte de NTLink.
 
 Espere la validación y activación de su cuenta.
 
-💡 Nota: Todos los paquetes de timbrado incluyen IVA y cuentan con actualizaciones del SAT, además de asistencia técnica durante el tiempo de uso.
+💡 **Nota: ** Todos los paquetes de timbrado incluyen IVA y cuentan con actualizaciones del SAT, además de asistencia técnica durante el tiempo de uso.
 
 
 ## 2️⃣ Inicio de Sesión 
 
 Para acceder al portal de facturación y comenzar a generar sus CFDI:
 
-Ingrese a [Factura Gratuito 4.0](https://cfdi33.ntlink.com.mx/FacturaGratuito40).
++ Ingrese a [Factura Gratuito 4.0](https://cfdi33.ntlink.com.mx/FacturaGratuito40).
 
-Haga clic en "Iniciar Sesión".
++ Haga clic en "Iniciar Sesión".
 
-Introduzca sus credenciales de acceso (usuario y contraseña).
++ Introduzca sus credenciales de acceso (usuario y contraseña).
 
-Presione el botón "Acceder".
++ Presione el botón "Acceder".
 
 Una vez dentro, podrá gestionar sus facturas y realizar el timbrado de CFDI.
 
-💡 Si olvidó su contraseña, utilice la opción "Recuperar Contraseña" en la página de inicio.
+💡 Si olvidó su contraseña, utilice la opción _"Recuperar Contraseña"_ en la página de inicio.
 
 ## 3️⃣ Conoce el portal NTLink
 
