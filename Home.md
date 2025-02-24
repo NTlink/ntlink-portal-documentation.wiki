@@ -41,7 +41,7 @@ Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus prueb
 
 Espere la validación y activación de su cuenta.
 
-💡 **Nota: ** Todos los paquetes de timbrado incluyen IVA y cuentan con actualizaciones del SAT, además de asistencia técnica durante el tiempo de uso.
+💡 **Nota**: Todos los paquetes de timbrado incluyen IVA y cuentan con actualizaciones del SAT, además de asistencia técnica durante el tiempo de uso.
 
 
 ## 2️⃣ Inicio de Sesión 
