@@ -23,6 +23,9 @@ Pasos para realizar el registro:
 
 Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus pruebas.
 
+
+![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-ws-cfdi-documentation/blob/master/home/register.gif)
+
 📌 Opción 2: Registro por correo electrónico ®️ 
 
 + Descargue y complete los formatos adjuntos en el correo de registro.
