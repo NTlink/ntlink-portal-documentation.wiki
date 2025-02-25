@@ -40,9 +40,14 @@ Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus prueb
 
     * Constancia de situación fiscal actualizada.
 
+
 + Envíe toda la documentación a ventas@ntlink.com.mx Indicándonos que solicita registrarse en el portal.
 
 Espere la validación y activación de su cuenta.
+
++ En el caso de requerir mas timbres realice el pago correspondiente y adjunte el comprobante en el mismo correo:
+
+![Lista de costos NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/costos.jpg)
 
 💡 **Nota**: Todos los paquetes de timbrado incluyen IVA y cuentan con actualizaciones del SAT, además de asistencia técnica durante el tiempo de uso.
 
@@ -60,6 +65,10 @@ Para acceder al portal de facturación y comenzar a generar sus CFDI:
 + Presione el botón "Acceder".
 
 Una vez dentro, podrá gestionar sus facturas y realizar el timbrado de CFDI.
+
+![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/inicio.gif)
+
+
 
 💡 Si olvidó su contraseña, utilice la opción _"Recuperar Contraseña"_ en la página de inicio.
 
