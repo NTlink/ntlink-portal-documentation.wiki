@@ -28,9 +28,9 @@ Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus prueb
 
 📌 Opción 2: Registro por correo electrónico ®️ 
 
-+ Descargue y complete los formatos adjuntos en el correo de registro.
++ Descargue y complete los formatos [Carta de Autorizacion.docx](https://docs.google.com/document/d/1c6cLvo1qhaNfb9CIc9QlZNAB_F1ZIIag/edit?usp=sharing&ouid=115325251182359867105&rtpof=true&sd=true) y [Registro NTlink.docx](https://docs.google.com/document/d/1m4GOlfqszyAYOjM1gtT4hKmiwkrTTU_r/edit?usp=sharing&ouid=115325251182359867105&rtpof=true&sd=true)
 
-+ Asegúrese de que la carta de autorización esté firmada.
++ Asegúrese de que la carta de autorización esté firmada, para esto escanee el documento.
 
 + Adjunte los siguientes documentos:
 
@@ -40,7 +40,7 @@ Una vez registrado, se le otorgarán 5 timbres gratuitos para realizar sus prueb
 
     * Constancia de situación fiscal actualizada.
 
-+ Envíe toda la documentación al equipo de soporte de NTLink.
++ Envíe toda la documentación a ventas@ntlink.com.mx Indicándonos que solicita registrarse en el portal.
 
 Espere la validación y activación de su cuenta.
 
