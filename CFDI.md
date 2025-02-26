@@ -4,13 +4,24 @@
 
 En esta sección se introducen los datos principales del comprobante fiscal:
 
-- **Información del emisor y receptor**: Datos esenciales sobre ambas partes.
-- **Fecha y hora de expedición**: Momento exacto de la emisión de la factura.
+- **Información del emisor y receptor**: Datos esenciales sobre ambas partes como lo son RFC y Razón Social.
+- **Fecha y hora de expedición**: Momento exacto de la emisión de la factura (Requiere activación).
 - **Datos adicionales**:
-  - Forma de pago.
-  - Método de pago.
-  - Número de certificado y sello digital.
-- Para ciertos clientes, como “Público en general”, se agrega la **Información global**, que incluye datos sobre periodicidad, mes(es) y año.
+  - Forma de pago: Se refiere al medio físico y/o electrónico utilizado para efectuar el pago de un bien o servicio.
+  - Método de pago: Indica la modalidad en que se realiza el pago puede ser PUE (Pago en una sola exhibición) o PPD (Pago en Parcialidades)
+- ** Folio y serie del comprobante.
+- ** Lugar de Expedición.
+- ** Tipo del Comprobante: Puede seleccionar entre Factura (CFDI de Ingreso), Traslado, Egresos (Notas de crédito), Recibos de arrendamiento, etc.
+- ** Uso del CFDI: Indica la finalidad o el destino fiscal que el receptor le dará al comprobante. Se selecciona de un catálogo oficial del SAT
+- ** Moneda
+- ** Observaciones: Datos adicionales de la factura.
+
+- Para casos específicos, como facturas de venta general, se agrega la **Información global**, que incluye datos sobre periodicidad, mes(es) y año.
+
+
+![Datos Generales](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/general.gif)
+
+
 
 ### 🔢 **Relacionados**
 
