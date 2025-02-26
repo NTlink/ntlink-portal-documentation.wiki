@@ -70,7 +70,12 @@ Una vez dentro, podrá gestionar sus facturas y realizar el timbrado de CFDI.
 
 
 
-💡 Si olvidó su contraseña, utilice la opción _"Recuperar Contraseña"_ en la página de inicio.
+💡 Si olvidó su contraseña, utilice la opción _"Recuperar Contraseña"_ en la página de inicio. Introduzca su correo de usuario y el RFC de la cuenta e inmediatamente recibirá una contraseña de acceso al portal NTLink
+
+![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/pass.gif)
+
+
+
 
 ## 3️⃣ Conoce el portal NTLink
 
