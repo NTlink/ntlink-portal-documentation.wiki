@@ -81,4 +81,49 @@ Al terminar el proceso de certificación el portal entrega el archivo XML corres
 
 ### 🔢 **Complementos Disponibles**
 
+Un complemento de CFDI es una sección adicional que se integra en la factura electrónica para incluir información específica y detallada que no forma parte de los campos básicos del comprobante.
+
+Dentro del Portal NTLink podrá encontrar una gran variedad de complementos de facturación entre los que están disponibles: 
+
+* CFDI Aduanal:
+Complemento utilizado en operaciones de comercio exterior para incorporar información aduanera, como datos de pedimentos y trámites de importación o exportación.
+
+* Retenciones e información de pagos:
+Complemento que detalla las retenciones fiscales aplicadas (como IVA o ISR) y la información de pagos, lo que permite registrar de forma precisa los importes retenidos y pagados en una transacción.
+
+* Impuestos Locales:
+Complemento para incluir en el CFDI los impuestos de carácter local (estatales, municipales u otros) que no están cubiertos por la normativa federal.
+
+* Complemento INE:
+Complemento que añade información requerida por el Instituto Nacional Electoral para operaciones relacionadas con procesos electorales, asegurando el cumplimiento de las normativas específicas en materia electoral.
+
+* Complemento de Pagos V2.0:
+Complemento que permite documentar operaciones en parcialidades, registrando detalles de cada pago efectuado contra una factura, lo que facilita la conciliación de saldos y pagos.
+
+* Servicio Parcial de Construcciones:
+Complemento aplicado en el sector construcción para facturar servicios parciales, en el que se especifica el porcentaje o avance de obra facturado en cada emisión.
+
+* Complemento de compra/venta de vehículos usados:
+Complemento diseñado para operaciones de compraventa de vehículos usados, en el que se incluyen datos adicionales sobre el vehículo y las condiciones específicas de la transacción.
+
+* Carta Porte V3.1:
+Complemento que se utiliza en el traslado de mercancías, proporcionando información detallada sobre la carga, origen, destino y datos del transporte, requisito en operaciones de logística.
+
+* Comercio Exterior V2.0:
+Complemento para facturas de operaciones internacionales que incluye información aduanera y de transporte, permitiendo detallar las condiciones y datos específicos de las transacciones de importación o exportación.
+
+* Complemento de Instituciones Educativas (IEDU):
+Complemento que aplican las instituciones educativas para emitir CFDI, incorporando datos específicos relacionados con servicios educativos, becas y otros requisitos fiscales particulares del sector.
+
+* CFDI A cuenta de terceros:
+Complemento que se utiliza cuando la factura se emite en representación o a cuenta de un tercero, detallando los anticipos o pagos parciales efectuados en nombre de otra persona o entidad.
+
+
+Contacta con un agente de soporte para conocer precios de los complementos, o si buscas algun complemento especifico indicanos y con gusto cotizaremos el desarrollo e integración del mismo 
+
+
+### 🔢 **Addendas Disponibles**
+
+Una addenda es una sección opcional en una factura electrónica que permite incluir información adicional o personalizada de interés para el emisor o receptor, sin tener efecto fiscal, ya que no forma parte del comprobante oficial validado por el SAT.
+
 ---
