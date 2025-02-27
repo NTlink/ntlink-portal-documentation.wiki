@@ -3,7 +3,9 @@
 
  + 📝 Los usuarios pueden enviar solicitudes o reportar problemas a través de un formulario.
  + 🎫 Se genera un “ticket” de soporte que permite dar seguimiento a la incidencia.
- + 🎥 Además, se ofrecen recursos adicionales como tutoriales y videos para solucionar problemas comunes.
+
+![contacto](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/contacto.gif)
+
 
 Soporte y Contacto
 
