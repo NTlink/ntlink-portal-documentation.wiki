@@ -1,10 +1,15 @@
 ## **Clientes**
 
-La sección de **Clientes** está destinada a gestionar la información de los receptores de los CFDI.
+LLa sección de "Clientes" del portal NTlink es la herramienta que permite administrar la información de quienes recibirán las facturas. En ella puedes registrar nuevos clientes, editar y actualizar sus datos fiscales (como RFC, razón social y domicilio) y consultarlos para emitir CFDI de forma correcta y eficiente.
+
+Se puede dar de alta la cantidad de clientes que usted requiera, no hay un limite.
+
 
 ### 🧑‍🤝‍🧑 **Agregar Cliente**
 
-Para registrar un nuevo cliente, se deben capturar los siguientes datos:
+Para registrar un nuevo cliente, tiene que dirigirse a la sección CLIENTES, seleccionar la empresa emisora y dar clic en el botón AGREGAR
+
+![nuevocliente](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/nuevocliente.gif)
 
 #### ℹ️  **Datos**
 
