@@ -85,6 +85,10 @@ Un complemento de CFDI es una sección adicional que se integra en la factura el
 
 Dentro del Portal NTLink podrá encontrar una gran variedad de complementos de facturación entre los que están disponibles: 
 
+![Complementos](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/complemento.gif)
+
+
+
 * CFDI Aduanal:
 Complemento utilizado en operaciones de comercio exterior para incorporar información aduanera, como datos de pedimentos y trámites de importación o exportación.
 
@@ -123,6 +127,9 @@ Complemento que se utiliza cuando la factura se emite en representación o a cue
 
 
 ### 🔢 **Addendas Disponibles**
+
+
+![Complementos](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/complemento.gif)
 
 Una addenda es una sección opcional en una factura electrónica que permite incluir información adicional o personalizada de interés para el emisor o receptor, sin tener efecto fiscal, ya que no forma parte del comprobante oficial validado por el SAT. Contamos con un amplio catálogo de addendas en las que destacan: 
 
