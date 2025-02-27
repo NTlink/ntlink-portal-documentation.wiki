@@ -150,5 +150,6 @@ Complemento que se emplea en las facturas para Amazon, integrando información e
 * Addenda Asonioscoc:
 Addenda propia de Asonioscoc, en la que se agregan datos complementarios acordes a sus necesidades administrativas y de control, sin implicar efectos fiscales.
 
+
 Cada addenda es una sección adicional que las empresas utilizan para adaptar la factura electrónica a sus requerimientos específicos, por lo que si necesitas el desarrollo de una addenda especifica [Contacta](https://ntl1nk.3cx.com.mx:5001/LiveChat81806) con un agente de soporte para conocer precios de las addendas disponibles, o con gusto cotizaremos el desarrollo e integración de la misma 
----
+
