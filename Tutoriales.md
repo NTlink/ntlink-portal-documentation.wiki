@@ -4,7 +4,7 @@
 Aquí tienes una lista de videos de nuestro canal, selecciona el que se adapte a tu necesidad de soporte:
 
 <div align="Center">
-<b>¡Visita nuestro canal!</div>
+<b>¡Visita nuestro canal!</b>
 </div>
 
 <div align="Center">
