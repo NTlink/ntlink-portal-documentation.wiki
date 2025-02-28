@@ -5,12 +5,14 @@ Aquí tienes una lista de videos de nuestro canal, selecciona el que se adapte a
 
 <div align="Center">
 **¡Visita nuestro canal!**
+</div>
 
-
+<div>
 <a href="https://www.youtube.com/@ntlinkcomunicaciones2617" target="_blank" style="padding:20px">
     <img src="https://raw.githubusercontent.com/NTlink/ntlink-ws-cfdi-documentation/refs/heads/master/home/youtube.png" 
          alt="Logo Youtube NTLink" width="50">
 </div>
+
 [¿Cómo funciona la sección IMPUESTOS - Portal CFDI NTLink ? #sat #facturas #cfdi](https://www.youtube.com/watch?v=Y_QdqOfWWL0)
 
 [¿Cómo elaborar un complemento de Comercio Exterior en el portal NTLink? #sat #cfdi #facturas #facts](https://www.youtube.com/watch?v=pXG2B4YFemU)
