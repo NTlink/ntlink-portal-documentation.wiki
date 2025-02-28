@@ -13,11 +13,11 @@ Aquí tienes una lista de videos de nuestro canal, selecciona el que se adapte a
          alt="Logo Youtube NTLink" width="50">
 </div>
 
-[¿Cómo funciona la sección IMPUESTOS - Portal CFDI NTLink ? #sat #facturas #cfdi](https://www.youtube.com/watch?v=Y_QdqOfWWL0)
+🔗 [¿Cómo funciona la sección IMPUESTOS - Portal CFDI NTLink ? #sat #facturas #cfdi](https://www.youtube.com/watch?v=Y_QdqOfWWL0)
 
-[¿Cómo elaborar un complemento de Comercio Exterior en el portal NTLink? #sat #cfdi #facturas #facts](https://www.youtube.com/watch?v=pXG2B4YFemU)
+🔗 [¿Cómo elaborar un complemento de Comercio Exterior en el portal NTLink? #sat #cfdi #facturas #facts](https://www.youtube.com/watch?v=pXG2B4YFemU)
 
-[¿Cómo modifico la fecha de expedición de un CFDI en el Portal NTLink?](https://www.youtube.com/watch?v=1sgRMTX0yi4)
+🔗 [¿Cómo modifico la fecha de expedición de un CFDI en el Portal NTLink?](https://www.youtube.com/watch?v=1sgRMTX0yi4)
 
 [¿Sabías que ahora en NTlink puedes modificar la fecha de expedición de tus CFDI?](https://www.youtube.com/watch?v=7_vIe-wRoNA)
 
