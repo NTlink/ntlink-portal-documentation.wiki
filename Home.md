@@ -1,4 +1,7 @@
-El portal de facturación 4.0 es la plataforma web a través de la cual los usuarios pueden generar y administrar sus comprobantes fiscales digitales (CFDI) en la versión 4.0. Para acceder, se utiliza la dirección:
+El portal de facturación 4.0 es la plataforma web a través de la cual los contribuyentes pueden generar y administrar sus comprobantes fiscales digitales (CFDI) en la versión 4.0.   Nuesro portal CFDI es una solución robusta y eficiente diseñada para simplificar y automatizar la generación y gestión de Comprobantes Fiscales Digitales por Internet (CFDI). Esta herramienta web optimiza los procesos contables y le ayuda a mantener el cumplimiento con las regulaciones del SAT.
+
+
+Para acceder, se utiliza la dirección:
 
 https://cfdi33.ntlink.com.mx/Facturacion40/
 
