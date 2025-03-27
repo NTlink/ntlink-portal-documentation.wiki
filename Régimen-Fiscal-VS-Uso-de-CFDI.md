@@ -1,3 +1,7 @@
+# Uso de CFDI permitido según el Régimen Fiscal
+
+## En este apartado te mostramos el uso de CFDI que corresponde a cada Régimen Fiscal, en la versión actual de CFDI 4.0
+
 <table>
  <thead>
   <tr>
