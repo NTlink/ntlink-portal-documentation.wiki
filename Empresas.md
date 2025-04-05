@@ -72,7 +72,7 @@ Para emitir facturas, es necesario configurar el **Lugar de expedición**:
 
 ### ℹ️  **Guarda tus Conceptos**
 
-El portal NTLink permite guardar el historico de concpetos para poder crear catalogos de productos/servicios. Una vez guardados los conceptos, estos se pueden agregar en las facturas en el momento de realizar alguna. 
+El portal NTLink permite guardar el histórico de conceptos para poder crear catálogos de productos/servicios. Una vez guardados los conceptos, estos se pueden agregar en las facturas en el momento de realizar alguna. 
 
 
 ![conceptos](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/concepto.gif)
