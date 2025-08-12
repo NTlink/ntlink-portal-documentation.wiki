@@ -18,15 +18,15 @@ Si se requieren más, puedes adquirir espacios adicionales con costo.
 
 2. Realiza el llenado del comprobante cuya plantilla desees guardar 
 
-![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantillalenado.gif)
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantillallenado.gif)
 
 3. Una vez realizado el llenado para guardar la plantilla da clic en la opcion Guardar Plantilla 
 
-![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantillaguardado.gif)
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/guardap.gif)
 
 4. Para reutilizar la plantilla en otra ocasión damos clic en "Activar plantillas" y seleccionar la plantilla a utilizar. Listo se realizara el prellenado automatico. 
 
-![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/activaplantilla.gif)
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/activap.gif)
 
 
 
