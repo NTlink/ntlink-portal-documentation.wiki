@@ -12,8 +12,47 @@ Si se requieren más, puedes adquirir espacios adicionales con costo.
 
 ### Funcionamiento 
 
+1. Ingresa al portal CFDI con tus credenciales y selecciona la CFDI - CFDI40 
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantillabien1.gif)
+
+2. Realiza el llenado del comprobante cuya plantilla desees guardar 
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantillalenado.gif)
+
+3. Una vez realizado el llenado para guardar la plantilla da clic en la opcion Guardar Plantilla 
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantillaguardado.gif)
+
+4. Para reutilizar la plantilla en otra ocasión damos clic en "Activar plantillas" y seleccionar la plantilla a utilizar. Listo se realizara el prellenado automatico. 
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/activaplantilla.gif)
+
+
+
+## Validador de CFDI
+
+El validador XML del Portal CFDI de NTLink permite a los usuarios verificar la estructura y validez técnica de cualquier archivo CFDI en formato XML antes de su timbrado o envío.
+
+Esta herramienta es especialmente útil para desarrolladores, integradores o empresas que generan sus comprobantes de forma externa, ya que permite asegurar que el archivo cumple con los requisitos del SAT y evitar errores en el proceso de timbrado.
+
+
+### Funcionamiento 
+
 1. Ingresa al portal CFDI con tus credenciales y selecciona la opción VALIDAR XML
 
 
-![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-ws-cfdi-documentation/blob/master/home/plantilla1.gif)
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantilla1.gif)
+
+2. Dar clic en Examinar para seleccionar el archivo ****XML**** a validar
+
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/plantilla2.gif)
+
+
+3. Dar clic en VALIDAR y observaras los resultados de la validación del XML
+
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/validador3.gif)
+
 
