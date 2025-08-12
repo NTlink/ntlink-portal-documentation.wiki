@@ -9,3 +9,10 @@ Esta herramienta es ideal para usuarios que emiten facturas con frecuencia a los
 Permite almacenar hasta 3 plantillas gratuitas por cuenta.
 
 Si se requieren más, puedes adquirir espacios adicionales con costo. 
+
+### Funcionamiento 
+
+1. Ingresa al portal CFDI con tus credenciales y selecciona la opción VALIDAR XML
+
+
+
