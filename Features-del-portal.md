@@ -15,4 +15,5 @@ Si se requieren más, puedes adquirir espacios adicionales con costo.
 1. Ingresa al portal CFDI con tus credenciales y selecciona la opción VALIDAR XML
 
 
+![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-ws-cfdi-documentation/blob/master/home/plantilla1.gif)
 
