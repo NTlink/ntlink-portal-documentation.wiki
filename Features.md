@@ -1,1 +1,0 @@
-Caracteristicas del portal CDFI
