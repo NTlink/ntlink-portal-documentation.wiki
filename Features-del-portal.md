@@ -56,3 +56,15 @@ Esta herramienta es especialmente útil para desarrolladores, integradores o emp
 ![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/validador3.gif)
 
 
+## Carga Masiva de conceptos
+
+La funcionalidad de carga masiva de conceptos del Portal CFDI de NTLink permite a los usuarios guardar catálogos de sus productos/servicios esto para poder utilizarlos posteriormente al realizar un CFDI.
+
+Esta herramienta es ideal para usuarios que emiten facturas con frecuencia con los mismos productos/Servicios para agilizar el llenado de sus comprobantes. 
+
+No existe un limite de conceptos a guardar, ideal para empresas que manejan grandes cantidades de productos.
+
+
+
+### Funcionamiento 
+
