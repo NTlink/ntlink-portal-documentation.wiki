@@ -68,3 +68,28 @@ No existe un limite de conceptos a guardar, ideal para empresas que manejan gran
 
 ### Funcionamiento 
 
+1. Ingresa al portal CFDI con tus credenciales y selecciona la Opción EMPRESAS
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/1 - concpeots.gif) 
+
+2. Visualizás una tabla con los datos de tu Razón social, Daremos click en la opción Conceptos de la empresa a la que queramos cargar los conceptos.
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/2 -  conceptas.gif) 
+
+3.  A continuación veremos la pantalla Catálogo de conceptos, descargamos la plantilla y procederemos a llenar nuestro catálogo. 
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/3  - conceptos.gif) 
+
+4. Una vez tengamos nuestro archivo de Excel, damos clic en el botón CARGA MASIVA, seleccionamos el archivo con el botón EXAMINAR.
+Si el catálogo esta correctamente formado podremos visualizar una lista con todos los conceptos que este contenga, de lo contrario marcará error. 
+
+
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/images/4 - conceptos.gif) 
+
+5. daremos clic en AGREGAR. Ahora nuestro catálogo quedará cargado en la empresa selaccionada
+
+
+
+
+
+
