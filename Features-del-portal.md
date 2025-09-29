@@ -83,13 +83,12 @@ No existe un limite de conceptos a guardar, ideal para empresas que manejan gran
 4. Una vez tengamos nuestro archivo de Excel, damos clic en el botón CARGA MASIVA, seleccionamos el archivo con el botón EXAMINAR.
 Si el catálogo esta correctamente formado podremos visualizar una lista con todos los conceptos que este contenga, de lo contrario marcará error. 
 
-
 ![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/1concpeots.gif) 
 
 
 5. daremos clic en AGREGAR. Ahora nuestro catálogo quedará cargado en la empresa selaccionada
 
-
+![platilla NTLINK](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/5conceptos.gif) 
 
 
 
